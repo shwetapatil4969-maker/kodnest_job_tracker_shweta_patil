@@ -1,0 +1,117 @@
+.page {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.content {
+    padding: 0 var(--space-xl) var(--space-xl);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.summaryBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 16px 24px;
+    background-color: white;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.progressInfo {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.count {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.label {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+.statusWarning {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #B45309;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.statusSuccess {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #16A34A;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.listCard {
+    padding: 8px 0;
+}
+
+.itemRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.itemRow:last-child {
+    border-bottom: none;
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
+.itemText {
+    font-size: 15px;
+    color: var(--color-text-primary);
+}
+
+.tooltip {
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+    background-color: #f9f9f9;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

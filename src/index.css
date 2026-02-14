@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  /* Color System */
+  --color-bg: #F7F6F3;
+  --color-text-primary: #111111;
+  --color-text-secondary: #555555;
+  --color-accent: #8B0000;
+  --color-accent-hover: #660000;
+  --color-success: #2E7D32; /* Muted Green */
+  --color-warning: #B45309; /* Muted Amber */
+  --color-border: #E0E0E0;
+  --color-card-bg: #FFFFFF;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing System */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* Animation */
+  --transition-default: 150ms ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: var(--space-sm);
+}
+
+p {
+  margin-bottom: var(--space-sm);
+  max-width: 720px;
+}
+
+button {
+  font-family: var(--font-body);
+  transition: all var(--transition-default);
+}
+
+/* Utilities */
+.text-accent { color: var(--color-accent); }
+.bg-accent { background-color: var(--color-accent); }

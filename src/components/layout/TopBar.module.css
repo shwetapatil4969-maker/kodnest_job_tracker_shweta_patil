@@ -1,0 +1,58 @@
+.topbar {
+    height: 60px;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--space-md);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.projectName {
+    font-weight: 600;
+    font-family: var(--font-body);
+    color: var(--color-text-primary);
+    font-size: 14px;
+}
+
+.center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.progress {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    font-variant-numeric: tabular-nums;
+}
+
+.statusBadge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    padding: 4px 12px;
+    border-radius: 99px;
+    background-color: white;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+}
+
+.statusDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--color-warning);
+    /* Default In Progress */
+}

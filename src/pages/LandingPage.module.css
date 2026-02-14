@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: var(--space-xl);
+    text-align: center;
+}
+
+.hero {
+    max-width: 800px;
+}
+
+.headline {
+    font-family: var(--font-heading);
+    font-size: 56px;
+    line-height: 1.1;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-md);
+}
+
+.subtext {
+    font-family: var(--font-body);
+    font-size: 20px;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-xl);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+}
